@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: takeout
+  profiles:
+    active: @activatedEnv@
+
+server:
+  port: 8081
+address: beijing
+age: 13
+
+consumer:
+  username: lisi
+  age: 30
+  hobby: swim,travel,read
+  email: 111@qq.com

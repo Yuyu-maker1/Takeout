@@ -1,0 +1,15 @@
+package com.yu.takeout.mapper;
+
+import com.mybatisflex.core.BaseMapper;
+import com.yu.takeout.entity.Dish;
+import org.apache.ibatis.annotations.Mapper;
+
+/**
+ * 菜品管理 Mapper
+ * @author Yu
+ * @since 1.0.0
+ */
+@Mapper
+public interface DishMapper extends BaseMapper<Dish> {
+
+}

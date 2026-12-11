@@ -1,0 +1,7 @@
+spring.application.name=Takeout
+server.port=8081
+address=beijing
+age=13
+
+consumer.username=lisi
+consumer.age=30
